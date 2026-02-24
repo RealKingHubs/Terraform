@@ -32,6 +32,7 @@ This project provisions a complete AWS networking stack:
 *   **Compute:** EC2 Instance running **Docker**, bootstrapped via `userdata.tpl`.
 
 ---
+<img width="692" height="583" alt="terraform 1st drawio" src="https://github.com/user-attachments/assets/298c2874-1418-410e-8eca-9861dc8572a3" />
 
 ##  File Structure
 
@@ -61,7 +62,7 @@ This project provisions a complete AWS networking stack:
 
 4. **Cleanup**
 To avoid unexpected AWS bills:
- ```bash
-  terraform destroy
+      ```bash
+        terraform destroy
 
-
+Check out the full article on <a href = "https://medium.com/@RealKingHubs/how-i-conquered-aws-with-terraform-me-1-terraform-0-a27b1dcaac69">Medium</a>  | <a href = "https://realkinghubs-blog.hashnode.dev/from-console-to-configuration-building-a-secure-aws-stack-with-terraform">HashNode</a>
